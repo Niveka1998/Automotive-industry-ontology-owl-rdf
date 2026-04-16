@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:auto="http://www.automotive-industry-ontology.com/automotive#">
+
+    <!--Ontology header-->
+    <owl:Ontology rdf:about="http://www.automotive-industry-ontology.com/automotive">
+        <rdfs:label>Automotive Industry Ontology</rdfs:label>
+        <rdfs:comment>This ontology represents the knowledge in automotive industry domain.</rdfs:comment>
+    </owl:Ontology>
+
+    <!--Classes-->
+
+    <!--Root class-->
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#AutomotiveIndustry">
+        <rdfs:label>Automotive Industry</rdfs:label>
+        <rdfs:comment>The root class representing the automotive industry domain.</rdfs:comment>
+    </owl:Class>
+
+    <!--Vehicle Components branch-->
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#VehicleComponents">
+        <rdfs:label>Vehicle Components</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#AutomotiveIndustry"/>
+        <rdfs:comment>Different types of vehicle's subsystems.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#Engine">
+        <rdfs:label>Engine</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#VehicleComponents"/>
+        <rdfs:comment>The engine system of a vehicle.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#BrakingSystem">
+        <rdfs:label>Braking System</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#VehicleComponents"/>
+        <rdfs:comment>The braking system of a vehicle.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#ElectricalUnit">
+        <rdfs:label>Electrical Unit</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#VehicleComponents"/>
+        <rdfs:comment>Electrical control units in a vehicle.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#SuspensionSystem">
+        <rdfs:label>Suspension System</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#VehicleComponents"/>
+        <rdfs:comment>The suspension system of a vehicle.</rdfs:comment>
+    </owl:Class>
+
+    <!--Manufacturing process branch-->
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#ManufacturingProcess">
+        <rdfs:label>Manufacturing Process</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#AutomotiveIndustry"/>
+        <rdfs:comment>Workflows involved in vehicle production.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#Welding">
+        <rdfs:label>Welding</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#ManufacturingProcess"/>
+        <rdfs:comment>Welding process in vehicle manufacturing.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#Painting">
+        <rdfs:label>Painting</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#ManufacturingProcess"/>
+        <rdfs:comment>Painting process in vehicle manufacturing.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#Assembly">
+        <rdfs:label>Assembly</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#ManufacturingProcess"/>
+        <rdfs:comment>Vehicle assembly process.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#Inspection">
+        <rdfs:label>Inspection</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#ManufacturingProcess"/>
+        <rdfs:comment>Inspection process during manufacturing.</rdfs:comment>
+    </owl:Class>
+
+    <!--Quality assurance and testing branch-->
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#QualityAssurance">
+        <rdfs:label>Quality Assurance</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#AutomotiveIndustry"/>
+        <rdfs:comment>Processes to make sure the quality of a vehicle.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#DefectDetection">
+        <rdfs:label>Defect Detection</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#QualityAssurance"/>
+        <rdfs:comment>Methods used to detect defects in vehicles.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#PerformanceTesting">
+        <rdfs:label>Performance Testing</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#QualityAssurance"/>
+        <rdfs:comment>Tests to evaluate vehicle performance.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#CertificationProcedure">
+        <rdfs:label>Certification Procedure</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#QualityAssurance"/>
+        <rdfs:comment>Procedures for certifying vehicle quality.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#SafetyTesting">
+        <rdfs:label>Safety Testing</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#QualityAssurance"/>
+        <rdfs:comment>Safety tests performed on vehicles.</rdfs:comment>
+    </owl:Class>
+
+    <!--Compliance and regulations branch-->
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#ComplianceRegulation">
+        <rdfs:label>Compliance and Regulation</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#AutomotiveIndustry"/>
+        <rdfs:comment>Industry standards and regulations.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#SafetyStandard">
+        <rdfs:label>Safety Standard</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#ComplianceRegulation"/>
+        <rdfs:comment>Standards governing vehicle safety.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#EnvironmentalRegulation">
+        <rdfs:label>Environmental Regulation</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#ComplianceRegulation"/>
+        <rdfs:comment>Environmental regulations affecting automotive manufacturing.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#QualityStandard">
+        <rdfs:label>Quality Standard</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#ComplianceRegulation"/>
+        <rdfs:comment>Standards for automotive quality management.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#LegalRequirement">
+        <rdfs:label>Legal Requirement</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#ComplianceRegulation"/>
+        <rdfs:comment>Legal requirements affecting automotive manufacturing.</rdfs:comment>
+    </owl:Class>
+
+    <!--Maintenance and security policies branch-->
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#MaintenancePolicy">
+        <rdfs:label>Maintenance Policy</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#AutomotiveIndustry"/>
+        <rdfs:comment>Policies and practices for vehicle maintenance.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#ScheduledServicing">
+        <rdfs:label>Scheduled Servicing</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#MaintenancePolicy"/>
+        <rdfs:comment>Routine scheduled maintenance of vehicles.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#PartReplacement">
+        <rdfs:label>Part Replacement</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#MaintenancePolicy"/>
+        <rdfs:comment>Replacement of worn or faulty vehicle parts.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#FaultDiagnosis">
+        <rdfs:label>Fault Diagnosis</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#MaintenancePolicy"/>
+        <rdfs:comment>Diagnosing faults in vehicle systems.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.automotive-industry-ontology.com/automotive#PreventiveMaintenance">
+        <rdfs:label>Preventive Maintenance</rdfs:label>
+        <rdfs:subClassOf rdf:resource="http://www.automotive-industry-ontology.com/automotive#MaintenancePolicy"/>
+        <rdfs:comment>Proactive maintenance to prevent failures.</rdfs:comment>
+    </owl:Class>
+
+    <!--Object properties-->
+    <owl:ObjectProperty rdf:about="http://www.automotive-industry-ontology.com/automotive#hasComponent">
+        <rdfs:label>has component</rdfs:label>
+        <rdfs:domain rdf:resource="http://www.automotive-industry-ontology.com/automotive#VehicleComponents"/>
+        <rdfs:range rdf:resource="http://www.automotive-industry-ontology.com/automotive#VehicleComponenst"/>
+        <rdfs:comment>Relates a vehicle system to its sub-components.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.automotive-industry-ontology.com/automotive#testedBy">
+        <rdfs:label>tested by</rdfs:label>
+        <rdfs:domain rdf:resource="http://www.automotive-industry-ontology.com/automotive#VehicleComponents"/>
+        <rdfs:range rdf:resource="http://www.automotive-industry-ontology.com/automotive#QualityAssurance"/>
+        <rdfs:comment>Relates a vehicle component to its quality assurance test.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.automotive-industry-ontology.com/automotive#governedBy">
+        <rdfs:label>governed by</rdfs:label>
+        <rdfs:domain rdf:resource="http://www.automotive-industry-ontology.com/automotive#ManufacturingProcess"/>
+        <rdfs:range rdf:resource="http://www.automotive-industry-ontology.com/automotive#ComplianceRegulation"/>
+        <rdfs:comment>Relates a manufacturing process to the regulation that governs it.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.automotive-industry-ontology.com/automotive#requiresMaintenance">
+        <rdfs:label>requires maintenance</rdfs:label>
+        <rdfs:domain rdf:resource="http://www.automotive-industry-ontology.com/automotive#VehicleComponents"/>
+        <rdfs:range rdf:resource="http://www.automotive-industry-ontology.com/automotive#MaintenancePolicy"/>
+        <rdfs:comment>Relates a vehicle component to its required maintenance policy.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <!--Datatype properties-->
+    <owl:DatatypeProperty rdf:about="http://www.automotive-industry-ontology.com/automotive#hasHorsepower">
+        <rdfs:label>has horsepower</rdfs:label>
+        <rdfs:domain rdf:resource="http://www.automotive-industry-ontology.com/automotive#Engine"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment>The horsepower rating of an engine.</rdfs:comment>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="http://www.automotive-industry-ontology.com/automotive#hasServiceIntervalKm">
+        <rdfs:label>has service interval km</rdfs:label>
+        <rdfs:domain rdf:resource="http://www.automotive-industry-ontology.com/automotive#ScheduledServicing"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment>The service interval in kilometres.</rdfs:comment>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="http://www.automotive-industry-ontology.com/automotive#standardCode">
+        <rdfs:label>standard code</rdfs:label>
+        <rdfs:domain rdf:resource="http://www.automotive-industry-ontology.com/automotive#ComplianceRegulation"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The official code of a compliance standard.</rdfs:comment>
+    </owl:DatatypeProperty>
+
+    <!--Individuals-->
+
+    <!--Engine individuals-->
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#petrol_engine">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#Engine"/>
+        <rdfs:label>Internal petrol combustion engine</rdfs:label>
+        <auto:hasHorsepower rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1000</auto:hasHorsepower>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#diesel_engine">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#Engine"/>
+        <rdfs:label>Diesel internal combustion engine</rdfs:label>
+        <auto:hasHorsepower rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1006</auto:hasHorsepower>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#natural_gas_engine">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#Engine"/>
+        <rdfs:label>Compressed natural gas engine</rdfs:label>
+        <auto:hasHorsepower rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">500</auto:hasHorsepower>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#hybrid_electric_engine">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#Engine"/>
+        <rdfs:label>Hybrid electric vehicle</rdfs:label>
+        <auto:hasHorsepower rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">300</auto:hasHorsepower>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#plug_in_hybrid">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#Engine"/>
+        <rdfs:label>Plug-in hybrid electric vehicle</rdfs:label>
+        <auto:hasHorsepower rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">450</auto:hasHorsepower>
+    </rdf:Description>
+
+    <!--Breaking system individuals-->
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Hydraulic_Brake">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#BrakingSystem"/>
+        <rdfs:label>Hydraulic Brake</rdfs:label>
+        <auto:testedBy rdf:resource="http://www.automotive-industry-ontology.com/automotive#Brake_Safety_Test"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#ABS_System">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#BrakingSystem"/>
+        <rdfs:label>ABS System</rdfs:label>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Disc_Brake">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#BrakingSystem"/>
+        <rdfs:label>Disc Brake</rdfs:label>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Drum_Brake">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#BrakingSystem"/>
+        <rdfs:label>Drum Brake</rdfs:label>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Electronic_Brake">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#BrakingSystem"/>
+        <rdfs:label>Electronic Brake</rdfs:label>
+    </rdf:Description>
+
+    <!-- Manufacturing Process individuals -->
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Spot_Welding">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#Welding"/>
+        <rdfs:label>Spot Welding</rdfs:label>
+        <auto:governedBy rdf:resource="http://www.automotive-industry-ontology.com/automotive#ISO_TS_16949"/>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Arc_Welding">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#Welding"/>
+        <rdfs:label>Arc Welding</rdfs:label>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Robotic_Assembly">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#Assembly"/>
+        <rdfs:label>Robotic Assembly</rdfs:label>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Manual_Assembly">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#Assembly"/>
+        <rdfs:label>Manual Assembly</rdfs:label>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Electrostatic_Painting">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#Painting"/>
+        <rdfs:label>Electrostatic Painting</rdfs:label>
+    </rdf:Description>
+
+    <!-- Quality Assurance individuals -->
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Engine_Defect_Test">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#DefectDetection"/>
+        <rdfs:label>Engine Defect Test</rdfs:label>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Brake_Safety_Test">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#SafetyTesting"/>
+        <rdfs:label>Brake Safety Test</rdfs:label>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Crash_Test">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#SafetyTesting"/>
+        <rdfs:label>Crash Test</rdfs:label>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Emissions_Test">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#PerformanceTesting"/>
+        <rdfs:label>Emissions Test</rdfs:label>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Speed_Performance_Test">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#PerformanceTesting"/>
+        <rdfs:label>Speed Performance Test</rdfs:label>
+    </rdf:Description>
+
+    <!-- Compliance individuals -->
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#ISO_TS_16949">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#QualityStandard"/>
+        <rdfs:label>ISO/TS 16949</rdfs:label>
+        <auto:standardCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ISO/TS 16949</auto:standardCode>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Euro6_Emissions">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#EnvironmentalRegulation"/>
+        <rdfs:label>Euro 6 Emissions Standard</rdfs:label>
+        <auto:standardCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Euro 6</auto:standardCode>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#FMVSS">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#SafetyStandard"/>
+        <rdfs:label>FMVSS Safety Standard</rdfs:label>
+        <auto:standardCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">FMVSS</auto:standardCode>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#NCAP_Standard">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#SafetyStandard"/>
+        <rdfs:label>NCAP Safety Standard</rdfs:label>
+        <auto:standardCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NCAP</auto:standardCode>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#IATF_16949">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#QualityStandard"/>
+        <rdfs:label>IATF 16949</rdfs:label>
+        <auto:standardCode rdf:datatype="http://www.w3.org/2001/XMLSchema#string">IATF 16949</auto:standardCode>
+    </rdf:Description>
+
+    <!-- Maintenance individuals -->
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Clutch_Service">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#ScheduledServicing"/>
+        <rdfs:label>Clutch Service</rdfs:label>
+        <auto:hasServiceIntervalKm rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50000</auto:hasServiceIntervalKm>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Oil_Change">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#ScheduledServicing"/>
+        <rdfs:label>Oil Change</rdfs:label>
+        <auto:hasServiceIntervalKm rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10000</auto:hasServiceIntervalKm>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Brake_Pad_Replacement">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#PartReplacement"/>
+        <rdfs:label>Brake Pad Replacement</rdfs:label>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#OBD_Fault_Scan">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#FaultDiagnosis"/>
+        <rdfs:label>OBD Fault Scan</rdfs:label>
+    </rdf:Description>
+
+    <rdf:Description rdf:about="http://www.automotive-industry-ontology.com/automotive#Tyre_Rotation">
+        <rdf:type rdf:resource="http://www.automotive-industry-ontology.com/automotive#PreventiveMaintenance"/>
+        <rdfs:label>Tyre Rotation</rdfs:label>
+    </rdf:Description>
+
+
+</rdf:RDF>
